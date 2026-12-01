@@ -1,0 +1,58 @@
+name: Bug
+description: Something in Tripod doesn't work
+labels: [bug]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Tripod version
+      description: Tripod > About Tripod, for example 0.1.0-beta.3 (1820)
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version and Mac
+      placeholder: macOS 26.4, MacBook Pro M3
+    validations:
+      required: true
+  - type: dropdown
+    id: device
+    attributes:
+      label: Device
+      multiple: true
+      options:
+        - iOS Simulator
+        - Android emulator
+        - iPhone (cable)
+        - iPhone (Wi-Fi or Mirroring)
+        - Android phone (USB)
+        - Android phone (Wi-Fi or Device Companion)
+        - Mac app
+        - Web
+        - Not device-specific
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what you expected
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open ...
+        2. Tap ...
+  - type: textarea
+    id: report
+    attributes:
+      label: Feedback report
+      description: Help > Send Feedback in Tripod, then drag the zip here. Check its contents first; you choose what it holds.
+  - type: dropdown
+    id: agent
+    attributes:
+      label: Was a coding agent driving the device?
+      options: ["No", "Yes, through MCP", "Yes, through the CLI"]
