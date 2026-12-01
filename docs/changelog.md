@@ -2,10 +2,12 @@
 
 What is in each Tripod build, and what is known to be rough.
 
-## Beta 3 (0.1.0-beta.3)
+## 26.12.1 beta
+
+Versions are now the year, month and release, with the channel after them.
 
 - One row per Android phone. USB, wireless debugging and Device Companion show as badges on that row, and pulling the cable moves a running session to Device Companion.
-- Device Companion 0.6: the pairing code is confirmed on the Mac and on the phone.
+- Device Companion: the pairing code is confirmed on the Mac and on the phone.
 - Send an Android phone's or emulator's HTTP traffic through Packet Proxy, with the phone's own setting restored afterwards.
 - App Data shows folder sizes, a read-only database view, and Save state and Compare. Agents can read app storage; writing to it waits for you.
 - Recordings can show taps and swipes. Bug reports can include tap locations, off by default.
